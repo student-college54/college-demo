@@ -1,0 +1,18 @@
+-source/version control
+  -change-what, who, when 
+   -Svn, TFS, Git
+-GIT:-
+-Initialisation
+-Use cmd or terminal or powershell or git bash to execute git commands
+-git init:-we initialize a folder as a git repository
+-git config:-Who part
+           -git config user.email
+           -git config user.name
+-Any change (file add,delete,tex content change) in that folder (git repo)
+           - git add --all :stage changes for commit 
+           - git commit -m "short which describes the change " 
+
+           
+-GitHub
+-Web basics
+-Static site
